@@ -7,3 +7,6 @@ Text mining consist of 3 steps
 1. Converting text into a format that can be understood by algoirthms
 1. Extracting relevant information 
 
+#Use cases
+## Pacific trust credit union 
+## The inventor's den
