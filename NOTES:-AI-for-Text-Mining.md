@@ -20,7 +20,7 @@ Inventors's Den served as a corporate entity for entrepreneurs to run their busi
 
 The Inventors Den approached Evisort to analyze and categorize the contracts.
 
-#Text data
+# Text data
 Text data is unstructured and difficult for algorithms to analyze.
 Companies tried to structure the data manually(which was not scalable) but Evisort wanted to do this directly from the contract (which was very difficult to do).
 
