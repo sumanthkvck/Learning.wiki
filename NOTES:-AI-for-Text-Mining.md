@@ -7,19 +7,6 @@ Text mining consist of 3 steps
 1. Converting text into a format that can be understood by algoirthms
 1. Extracting relevant information 
 
-# Use cases
-## Pacific trust credit union 
-Credit union wanted to merge with a larger entity to stay relevant/in business. However there were two problems:
-* Loan contracts were inconsistent and recovery was dependent on loan officer
-* Compensation of loan officers was ad hoc
-Any larger organization wanted both these to be sorted out.
-Credit union approached Evisort to analyze Loan agreements and compensation contracts.
-
-## The inventor's den
-Inventors's Den served as a corporate entity for entrepreneurs to run their businesses. However there was no control on the contracts and some of them appeared to be illegal (like dealing in Marijuana)
-
-The Inventors Den approached Evisort to analyze and categorize the contracts.
-
 # Text data
 Text data is unstructured and difficult for algorithms to analyze.
 Companies tried to structure the data manually(which was not scalable) but Evisort wanted to do this directly from the contract (which was very difficult to do).
@@ -37,3 +24,21 @@ Below techniques are applied on the data:
   * Score is divided by frequency of the word in all documents. More the word occurs it means less significant it is
 * N-Grams
   * Combines two or more words to form additional rows of data (for e.g: words like '20 from', 'David Shall')
+
+# Use cases
+## Pacific trust credit union 
+### Problem Statement
+Credit union wanted to merge with a larger entity to stay relevant/in business. However there were two problems:
+* Loan contracts were inconsistent and recovery was dependent on loan officer
+* Compensation of loan officers was ad hoc
+Any larger organization wanted both these to be sorted out.
+Credit union approached Evisort to analyze Loan agreements and compensation contracts.
+### Solution
+
+## The inventor's den
+### Problem Statement
+Inventor's Den served as a corporate entity for entrepreneurs to run their businesses. However there was no control on the contracts and some of them appeared to be illegal (like dealing in Marijuana)
+
+The Inventors Den approached Evisort to analyze and categorize the contracts.
+### Solution
+
