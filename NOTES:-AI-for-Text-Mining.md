@@ -35,3 +35,5 @@ Below techniques are applied on the data:
   * Remove words that appear too often or too less in multiple contracts
 * TF-IDF (Reduce score of frequently occurring words)
   * Score is divided by frequency of the word in all documents. More the word occurs it means less significant it is
+* N-Grams
+  * Combines two or more words to form additional rows of data (for e.g: words like '20 from', 'David Shall')
