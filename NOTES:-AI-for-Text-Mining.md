@@ -9,4 +9,27 @@ Text mining consist of 3 steps
 
 #Use cases
 ## Pacific trust credit union 
+Credit union wanted to merge with a larger entity to stay relevant/in business. However there were two problems:
+* Loan contracts were inconsistent and recovery was dependent on loan officer
+* Compensation of loan officers was ad hoc
+Any larger organization wanted both these to be sorted out.
+Credit union approached Evisort to analyze Loan agreements and compensation contracts.
+
 ## The inventor's den
+Inventors's Den served as a corporate entity for entrepreneurs to run their businesses. However there was no control on the contracts and some of them appeared to be illegal (like dealing in Marijuana)
+
+The Inventors Den approached Evisort to analyze and categorize the contracts.
+
+#Text data
+Text data is unstructured and difficult for algorithms to analyze.
+Companies tried to structure the data manually(which was not scalable) but Evisort wanted to do this directly from the contract (which was very difficult to do).
+
+Below techniques were applied on the data:
+* Bag of words
+** Count number of occurrences of each word
+* Removing stop words
+** Remove common words which carry little meaning (like "and")
+* Stemming
+** Convert/Group words under a stem (or i would call it a tree), for e.g.: agreement comes under "agree" (is replaced with agree)
+* Limiting frequencies
+** Remove words that appear too often or too less in multiple contracts
