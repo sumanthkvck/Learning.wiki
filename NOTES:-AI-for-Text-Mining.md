@@ -16,7 +16,9 @@ The case study mostly explains steps 2 and 3 (Conversion of text data and extrac
 Text data is unstructured and difficult for algorithms to analyze.
 Companies tried to structure the data manually(which was not scalable) but Evisort wanted to do this directly from the contract (which was very difficult to do).
 
-Below techniques are applied on the data:
+"Bag of words" and other related techniques are applied on the data.
+At first glance it appears that "context" or "meaning" is lost but eventually the approach is still powerful enough to extract relevant information.
+
 ## Bag of words
 * Count number of occurrences of each word
 * Removing stop words
