@@ -25,8 +25,7 @@ Below techniques are applied on the data:
 * N-Grams
   * Combines two or more words to form additional rows of data (for e.g: words like '20 from', 'David Shall')
 
-# Use cases
-## Pacific trust credit union 
+# Use case 1: Pacific trust credit union 
 ### Problem Statement
 Credit union wanted to merge with a larger entity to stay relevant/in business. However there were two problems:
 * Loan contracts were inconsistent and recovery was dependent on loan officer
@@ -35,7 +34,7 @@ Any larger organization wanted both these to be sorted out.
 Credit union approached Evisort to analyze Loan agreements and compensation contracts.
 ### Solution
 
-## The inventor's den
+#Use case 2:  The Inventor's Den
 ### Problem Statement
 Inventor's Den served as a corporate entity for entrepreneurs to run their businesses. However there was no control on the contracts and some of them appeared to be illegal (like dealing in Marijuana)
 
