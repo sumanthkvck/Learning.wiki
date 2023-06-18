@@ -26,7 +26,7 @@ Companies tried to structure the data manually(which was not scalable) but Eviso
 
 Below techniques are applied on the data:
 * Bag of words
- *Count number of occurrences of each word
+* * Count number of occurrences of each word
 * Removing stop words
  * Remove common words which carry little meaning (like "and")
 * Stemming
