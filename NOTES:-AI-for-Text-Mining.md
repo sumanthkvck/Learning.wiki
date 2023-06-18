@@ -7,7 +7,7 @@ Text mining consist of 3 steps
 1. Converting text into a format that can be understood by algoirthms
 1. Extracting relevant information 
 
-#Use cases
+# Use cases
 ## Pacific trust credit union 
 Credit union wanted to merge with a larger entity to stay relevant/in business. However there were two problems:
 * Loan contracts were inconsistent and recovery was dependent on loan officer
