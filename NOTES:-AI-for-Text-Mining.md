@@ -26,10 +26,10 @@ Companies tried to structure the data manually(which was not scalable) but Eviso
 
 Below techniques are applied on the data:
 * Bag of words
-* * Count number of occurrences of each word
+  * Count number of occurrences of each word
 * Removing stop words
- * Remove common words which carry little meaning (like "and")
+  * Remove common words which carry little meaning (like "and")
 * Stemming
- * Convert/Group words under a stem (or i would call it a tree), for e.g.: agreement comes under "agree" (is replaced with agree)
+  * Convert/Group words under a stem (or i would call it a tree), for e.g.: agreement comes under "agree" (is replaced with agree)
 * Limiting frequencies
- * Remove words that appear too often or too less in multiple contracts
+  * Remove words that appear too often or too less in multiple contracts
