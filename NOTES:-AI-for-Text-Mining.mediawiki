@@ -41,7 +41,8 @@ Credit union wanted to merge with a larger entity to stay relevant/in business. 
 Any larger organization wanted both these to be sorted out.
 Credit union approached Evisort to analyze Loan agreements and compensation contracts.
 ==Solution==
-Supervised learning ('''Decision trees''') was used to solve this. An initial training set was used and model accuracy was evaluated on test set.
+Supervised learning ('''Decision trees''' - a model that consists of a tree of ''if-then'' conditions ) was used to solve this. It could detect the type of the contract (loan or compensation)
+
 {| class="wikitable" style="margin:auto"
 |+ Model accuracy with different approaches
 |-
