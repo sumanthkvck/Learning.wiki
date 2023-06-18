@@ -34,7 +34,7 @@ Any larger organization wanted both these to be sorted out.
 Credit union approached Evisort to analyze Loan agreements and compensation contracts.
 ### Solution
 
-#Use case 2:  The Inventor's Den
+# Use case 2:  The Inventor's Den
 ### Problem Statement
 Inventor's Den served as a corporate entity for entrepreneurs to run their businesses. However there was no control on the contracts and some of them appeared to be illegal (like dealing in Marijuana)
 
