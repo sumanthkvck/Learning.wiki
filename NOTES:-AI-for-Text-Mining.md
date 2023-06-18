@@ -25,11 +25,13 @@ Text data is unstructured and difficult for algorithms to analyze.
 Companies tried to structure the data manually(which was not scalable) but Evisort wanted to do this directly from the contract (which was very difficult to do).
 
 Below techniques are applied on the data:
-* Bag of words
-  * Count number of occurrences of each word
+## Bag of words
+* Count number of occurrences of each word
 * Removing stop words
   * Remove common words which carry little meaning (like "and")
 * Stemming
   * Convert/Group words under a stem (or i would call it a tree), for e.g.: agreement comes under "agree" (is replaced with agree)
 * Limiting frequencies
   * Remove words that appear too often or too less in multiple contracts
+* TF-IDF (Reduce score of frequently occurring words)
+  * Score is divided by frequency of the word in all documents. More the word occurs it means less significant it is
