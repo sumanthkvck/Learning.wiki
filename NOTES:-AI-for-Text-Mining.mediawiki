@@ -64,5 +64,6 @@ Inventor's Den served as a corporate entity for entrepreneurs to run their busin
 
 The Inventors Den approached Evisort to analyze and categorize the contracts.
 ==Solution==
-
-***
+In this case a list of contract types/labels was not available and the topics/labels were expected to be found by the algorithm.
+The technique applies was '''Latent Dirichlet Allocation (LDA)''' which seems to be a type of '''Topic Modeling'''. 
+The algorithm identifies a score for each word in different topics and finally groups documents under topics. It is rather complicated/not clear how the algorithm exactly works (A '''generative model''' is used, I was assuming some sort of unsupervised learning is used to identify the groups/topics and a human labels the topics)
