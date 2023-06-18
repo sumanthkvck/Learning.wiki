@@ -2,10 +2,15 @@
 
 
 # Introduction
+Evisort uses AI-based text mining to analyze data that is in the form of documents/notes (e.g.: Contracts, Medical records, repair records etc..)
+The case study explains techniques applied on "unstructured" text data and how it was useful in two real world examples: "Pacific trust credit Union" and "The Inventor's Den".
+
 Text mining consist of 3 steps
 1. Converting image into text
-1. Converting text into a format that can be understood by algoirthms
+1. Converting text into a format that can be understood by algorithms
 1. Extracting relevant information 
+
+The case study mostly explains steps 2 and 3 (Conversion of text data and extracting information)
 
 # Text data
 Text data is unstructured and difficult for algorithms to analyze.
